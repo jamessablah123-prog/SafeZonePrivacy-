@@ -1,0 +1,2 @@
+# SafeZonePrivacy-
+Captures webcam
